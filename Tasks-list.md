@@ -1,20 +1,35 @@
-🔧 Setup inicial
+## 🔧 Setup inicial
 
- crearProyectoAngular
+### Crear Proyecto Angular
+`ng new songsManagerApp --routing --style=css`
+`cd songsManagerApp`
 
- configurarTailwindCss
+### Configurar TailwindCss
+`npm install -D tailwindcss@3.4.1 autoprefixer@10.4.0 postcss`
+`npx tailwindcss init`
 
- configurarJsonServer
+### Configurar Json Server
+* `npm install json-server --save-dev`
+* Crear server/db.json con contenido inicial:
+`{`
+  `"songs": [`
+    `{ "id": 1, "title": "Imagine", "artist": "John Lennon", "year": 1971 }`
+  `]`
+`}`
+* Agregar script en package.json:
+`"scripts": {`
+  `"start:server": "json-server --watch server/db.json --port 3000"`
+`}`
 
- crearScriptInicioServidorJson
+* Run: `npm run start:server`
 
- configurarTraduccionesConNgxTranslate
+### Configurar Traducciones Con NgxTranslate
 
- estructurarCarpetasBase (core, shared, features, assets, i18n)
+### Estructurar Carpetas Base (core, shared, features, assets, i18n)
 
- configurarRoutingBasico
+### Configurar Routing Básico
 
- inicializarStateStore (NgRx, SignalStore o BehaviorSubjects)
+### Inicializar StateStore (NgRx, SignalStore o BehaviorSubjects)
 
 ⚙️ Lógica y servicios
 
