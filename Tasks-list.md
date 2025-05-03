@@ -35,7 +35,9 @@
  implementarSpinnersYLoaders
 
 🎨 Tareas de UI (Backlog UI)
+
 📄 Listado de canciones
+
  crearComponenteListaCanciones
 
  mostrarListaCanciones
@@ -45,6 +47,7 @@
  mostrarMensajeError
 
 ➕ Crear canción
+
  crearComponenteFormularioCancion
 
  implementarValidacionFormulario
@@ -52,6 +55,7 @@
  mostrarMensajeExitoAlCrear
 
 ✏️ Editar canción
+
  reutilizarFormularioParaEditar
 
  precargarDatosCancion
@@ -59,6 +63,7 @@
  mostrarMensajeExitoAlEditar
 
 🗑 Eliminar canción
+
  implementarBotonEliminar
 
  mostrarConfirmacionEliminar
@@ -66,18 +71,21 @@
  mostrarMensajeExitoAlEliminar
 
 🌍 Internacionalización
+
  crearArchivosTraduccion
 
  traducirTextosInterfaz
 
 📱 Responsive y diseño
+
  aplicarEstilosResponsive
 
  aplicarEstilosMobileFirst
 
  usarClasesTailwindDeUtilidad
 
-🧪 Testing (si hay tiempo)
+🧪 Testing
+
  testearServicioCanciones
 
  testearFormularioCancion
