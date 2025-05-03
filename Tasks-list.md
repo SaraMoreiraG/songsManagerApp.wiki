@@ -1,4 +1,5 @@
 🔧 Setup inicial
+
  crearProyectoAngular
 
  configurarTailwindCss
@@ -16,6 +17,7 @@
  inicializarStateStore (NgRx, SignalStore o BehaviorSubjects)
 
 ⚙️ Lógica y servicios
+
  crearModeloCancion
 
  crearServicioCanciones
